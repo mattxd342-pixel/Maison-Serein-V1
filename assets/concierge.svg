@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 620" role="img" aria-labelledby="title desc">
+<title id="title">Maison Serein travel concierge</title><desc id="desc">An original flat illustration of a hotel concierge in a pale blue uniform carrying two travel bags.</desc>
+<ellipse cx="212" cy="588" rx="145" ry="17" fill="#193e37" opacity=".13"/>
+<!-- suitcase left -->
+<g transform="translate(26 344) rotate(-4)">
+ <rect x="0" y="30" width="105" height="174" rx="9" fill="#e67d85" stroke="#193e37" stroke-width="6"/>
+ <path d="M34 30 V12 Q34 0 52 0 H66 Q81 0 81 13 V30" fill="none" stroke="#193e37" stroke-width="6"/>
+ <rect x="13" y="44" width="79" height="145" rx="5" fill="#f6e8bd" opacity=".65"/>
+ <path d="M20 61 H84 M20 171 H84" stroke="#193e37" stroke-width="3" opacity=".5"/>
+ <circle cx="18" cy="206" r="6" fill="#193e37"/><circle cx="87" cy="206" r="6" fill="#193e37"/>
+ <path d="M43 86 Q52 72 62 86 Q71 99 53 115 Q36 99 43 86Z" fill="#7caec0"/>
+</g>
+<!-- suitcase right -->
+<g transform="translate(295 390) rotate(4)">
+ <rect x="0" y="25" width="88" height="143" rx="8" fill="#7caec0" stroke="#193e37" stroke-width="6"/>
+ <path d="M26 25 V10 Q26 0 43 0 H56 Q69 0 69 11 V25" fill="none" stroke="#193e37" stroke-width="6"/>
+ <path d="M15 47 H73 M15 148 H73" stroke="#193e37" stroke-width="3" opacity=".5"/>
+ <circle cx="15" cy="170" r="5" fill="#193e37"/><circle cx="73" cy="170" r="5" fill="#193e37"/>
+</g>
+<!-- legs -->
+<path d="M163 405 L151 540 Q149 562 168 566 L201 566 L218 421Z" fill="#e5c998" stroke="#193e37" stroke-width="6" stroke-linejoin="round"/>
+<path d="M220 416 L238 545 Q242 564 261 562 L291 558 L267 404Z" fill="#e5c998" stroke="#193e37" stroke-width="6" stroke-linejoin="round"/>
+<path d="M150 547 Q126 552 120 574 Q118 590 145 591 H203 Q215 588 205 569 L195 556Z" fill="#193e37"/>
+<path d="M239 546 Q222 554 229 578 Q234 590 261 590 H302 Q317 583 299 566 L279 553Z" fill="#193e37"/>
+<!-- body and arms -->
+<path d="M150 204 Q206 183 262 205 L287 394 Q291 415 269 426 Q214 449 150 420 Q131 411 137 388Z" fill="#7caec0" stroke="#193e37" stroke-width="7" stroke-linejoin="round"/>
+<path d="M154 226 Q118 239 113 284 L96 357 Q91 378 109 385 Q128 391 137 368 L164 297" fill="#7caec0" stroke="#193e37" stroke-width="7" stroke-linecap="round"/>
+<path d="M260 225 Q301 237 305 279 L321 344 Q327 367 310 376 Q292 382 284 360 L265 296" fill="#7caec0" stroke="#193e37" stroke-width="7" stroke-linecap="round"/>
+<path d="M91 356 Q73 349 68 369 Q63 388 84 402 Q105 412 117 392 L112 374Z" fill="#b9795e" stroke="#193e37" stroke-width="5"/>
+<path d="M307 349 Q328 341 338 357 Q350 375 333 391 Q315 406 300 386 L296 367Z" fill="#b9795e" stroke="#193e37" stroke-width="5"/>
+<!-- neck, head -->
+<path d="M188 179 L189 211 Q207 232 231 211 L229 177Z" fill="#b9795e"/>
+<ellipse cx="208" cy="139" rx="58" ry="70" fill="#c88a6b" stroke="#193e37" stroke-width="6"/>
+<path d="M151 137 Q143 73 196 62 Q258 58 266 125 Q248 103 222 103 Q195 123 151 137Z" fill="#193e37"/>
+<path d="M165 149 Q179 143 192 151" fill="none" stroke="#193e37" stroke-width="4" stroke-linecap="round"/>
+<path d="M224 151 Q237 143 249 149" fill="none" stroke="#193e37" stroke-width="4" stroke-linecap="round"/>
+<path d="M202 177 Q211 184 221 176" fill="none" stroke="#193e37" stroke-width="4" stroke-linecap="round"/>
+<!-- cap -->
+<path d="M147 100 Q157 39 212 36 Q260 37 272 90 L251 98 Q198 79 147 100Z" fill="#e67d85" stroke="#193e37" stroke-width="6"/>
+<path d="M145 91 Q205 70 267 92 L267 107 Q205 87 148 109Z" fill="#f7d66c" stroke="#193e37" stroke-width="5"/>
+<!-- jacket details -->
+<path d="M207 224 V404" stroke="#f6e8bd" stroke-width="5"/>
+<g fill="#f7d66c" stroke="#193e37" stroke-width="2">
+ <circle cx="188" cy="258" r="7"/><circle cx="228" cy="258" r="7"/>
+ <circle cx="188" cy="292" r="7"/><circle cx="228" cy="292" r="7"/>
+ <circle cx="188" cy="326" r="7"/><circle cx="228" cy="326" r="7"/>
+ <circle cx="188" cy="360" r="7"/><circle cx="228" cy="360" r="7"/>
+</g>
+<path d="M157 220 Q176 246 206 246 Q238 246 259 220" fill="none" stroke="#f6e8bd" stroke-width="4"/>
+</svg>

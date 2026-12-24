@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" role="img" aria-labelledby="title desc">
+<title id="title">Maison Serein roadster</title><desc id="desc">An original pastel rose convertible carrying luggage along a Mediterranean coastal road.</desc>
+<defs>
+ <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#9bc7ce"/><stop offset="1" stop-color="#d4e7e2"/></linearGradient>
+ <linearGradient id="pink" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f2b0ad"/><stop offset="1" stop-color="#d97880"/></linearGradient>
+</defs>
+<path d="M0 235 Q170 145 300 205 T610 190 T900 165 V390 H0Z" fill="url(#sea)"/>
+<path d="M0 270 Q160 220 310 255 T610 240 T900 215" fill="none" stroke="#f6e8bd" stroke-width="5" opacity=".8"/>
+<circle cx="755" cy="65" r="44" fill="#f7d66c"/>
+<path d="M0 300 Q160 260 290 290 T560 280 T900 255 V390 H0Z" fill="#d7bd86"/>
+<path d="M0 340 Q180 285 355 330 T700 312 T900 300" fill="none" stroke="#fff5db" stroke-width="4" stroke-dasharray="14 14"/>
+<!-- roadster body -->
+<path d="M132 267 L180 226 Q218 201 285 198 L420 194 Q466 196 512 236 L583 253 Q622 265 633 298 L624 326 L105 326 L96 296 Q98 276 132 267Z" fill="url(#pink)" stroke="#193e37" stroke-width="7" stroke-linejoin="round"/>
+<path d="M220 221 Q250 175 311 171 L415 173 Q448 176 482 225Z" fill="#7caec0" stroke="#193e37" stroke-width="7" stroke-linejoin="round"/>
+<path d="M322 177 L324 222 L243 222 Q265 183 322 177Z" fill="#d3e6e2"/>
+<path d="M335 177 L414 180 Q442 184 466 222 L335 222Z" fill="#b9d8d6"/>
+<path d="M175 238 L507 238" stroke="#193e37" stroke-width="5"/>
+<path d="M112 278 L173 267 L176 289 L105 293Z" fill="#f7d66c" stroke="#193e37" stroke-width="4"/>
+<path d="M558 270 L610 282 L617 300 L558 296Z" fill="#f7d66c" stroke="#193e37" stroke-width="4"/>
+<path d="M270 253 H300" stroke="#193e37" stroke-width="5" stroke-linecap="round"/>
+<circle cx="210" cy="322" r="48" fill="#193e37"/><circle cx="210" cy="322" r="27" fill="#e7d8b7"/><circle cx="210" cy="322" r="9" fill="#7caec0"/>
+<circle cx="535" cy="322" r="48" fill="#193e37"/><circle cx="535" cy="322" r="27" fill="#e7d8b7"/><circle cx="535" cy="322" r="9" fill="#7caec0"/>
+<!-- luggage strapped to the rear -->
+<g transform="translate(485 110) rotate(5)">
+ <rect x="0" y="0" width="93" height="62" rx="8" fill="#7caec0" stroke="#193e37" stroke-width="5"/>
+ <rect x="10" y="-13" width="74" height="18" rx="5" fill="#f7d66c" stroke="#193e37" stroke-width="4"/>
+ <path d="M14 14 H79 M14 48 H79" stroke="#193e37" stroke-width="3" opacity=".6"/>
+ <path d="M35 0 V62" stroke="#f6e8bd" stroke-width="4"/>
+</g>
+<g transform="translate(555 148) rotate(-5)">
+ <rect x="0" y="0" width="60" height="47" rx="6" fill="#e67d85" stroke="#193e37" stroke-width="4"/>
+ <path d="M20 0 V47" stroke="#f6e8bd" stroke-width="3"/>
+ <path d="M10 10 H50" stroke="#193e37" stroke-width="2" opacity=".4"/>
+</g>
+<path d="M484 190 Q535 204 585 210" fill="none" stroke="#193e37" stroke-width="5" stroke-linecap="round" stroke-dasharray="6 8"/>
+<text x="70" y="75" font-family="monospace" font-size="18" letter-spacing="4" fill="#193e37">THE SCENIC ROUTE</text>
+<text x="70" y="104" font-family="Georgia,serif" font-size="28" font-style="italic" fill="#193e37">take the long way.</text>
+</svg>

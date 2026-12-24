@@ -1,0 +1,1387 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f6e8bd;color:#193e37;font-family:"DM Sans",sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}img{display:block;width:100%;height:100%;object-fit:cover}button,input,select{font:inherit}::selection{background:#f1a0a9;color:#183d37}.preloader{position:fixed;inset:0;z-index:100;background:#e8a0a7;color:#193e37;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;transition:opacity .7s,visibility .7s}.preloader.done{opacity:0;visibility:hidden}.preloader-mark{font:52px "Paytone One";letter-spacing:-.08em}.preloader-mark span{color:#f7d96c}.preloader p,.preloader-line{font:9px "DM Mono";letter-spacing:.18em}.preloader-line{width:150px;height:2px;background:#193e3740}.preloader-line i{display:block;height:100%;background:#193e37;animation:loading 1.15s ease forwards;transform-origin:left}@keyframes loading{to{transform:scaleX(0)}}.topline{height:30px;background:#193e37;color:#f6e8bd;display:flex;justify-content:space-between;align-items:center;padding:0 4.5%;font:8px "DM Mono";letter-spacing:.13em}.topline b{color:#f2a0a8}.header{height:86px;padding:0 4.5%;display:flex;align-items:center;justify-content:space-between;background:#f6e8bd;position:relative;z-index:20;border-bottom:1px solid #193e3725}.brand{display:flex;align-items:center;gap:10px}.brand-symbol{width:42px;height:42px;border:1.5px solid #193e37;border-radius:50%;display:grid;place-items:center;font:18px "Paytone One";position:relative}.brand-symbol span{position:absolute;right:-5px;top:-7px;color:#e77b83;font-size:15px}.brand-name{font:10px/1.05 "DM Mono";letter-spacing:.1em}.brand-name b{font-weight:500}.navigation{display:flex;align-items:center;gap:30px;font:9px "DM Mono";letter-spacing:.11em}.navigation>a:not(.nav-cta){position:relative}.navigation>a:not(.nav-cta):after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:1px;background:#193e37;transition:width .3s}.navigation>a:hover:after{width:100%}.nav-cta{background:#ed9ca5;padding:14px 18px;border-radius:30px;transition:transform .3s,background .3s}.nav-cta:hover{transform:rotate(-3deg) translateY(-2px);background:#f1b1a3}.nav-cta span{padding-left:12px}.menu-button{display:none}.hero{position:relative;min-height:780px;padding:72px 7.5% 55px;display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:3%;overflow:hidden;background:#f6e8bd}.hero-sky{position:absolute;width:420px;height:420px;border-radius:50%;background:#d2e7e4;right:-150px;top:-190px}.hero-copy{position:relative;z-index:2;padding:25px 0 70px}.eyebrow-pill{display:inline-flex;align-items:center;gap:9px;border:1px solid #193e37;border-radius:30px;padding:9px 14px;font:8px "DM Mono";letter-spacing:.12em}.eyebrow-pill span{color:#e77b83;font-size:15px}.hero h1{font:clamp(88px,11vw,168px)/.79 "Paytone One";letter-spacing:-.09em;margin:40px 0 24px;color:#193e37}.hero h1 em{font-family:Fraunces,serif;font-weight:400;font-style:italic;letter-spacing:-.11em;color:#e2767f}.period{color:#5688a1}.hero-description{font:17px/1.6 "Fraunces",serif;max-width:330px;margin:0 0 30px}.button{display:inline-flex;align-items:center;gap:32px;padding:16px 21px;border-radius:30px;font:9px "DM Mono";letter-spacing:.1em;transition:transform .3s,box-shadow .3s}.button:hover{transform:translateY(-4px) rotate(-1deg);box-shadow:0 8px 0 #193e3720}.button-dark{background:#193e37;color:#f6e8bd}.button span{font-size:16px}.hero-photo-wrap{position:relative;z-index:1;max-width:700px;width:100%;justify-self:end;padding:14px 15px 48px;background:#fff9e9;box-shadow:9px 12px 0 #193e3718;transform:rotate(2deg)}.photo-frame{height:510px;overflow:hidden;position:relative}.hero-photo{transition:transform 1.3s cubic-bezier(.2,.7,.2,1)}.hero-photo-wrap:hover .hero-photo{transform:scale(1.035)}.photo-label{position:absolute;bottom:0;left:0;background:#f7d66c;padding:11px 15px;font:8px "DM Mono";letter-spacing:.13em}.round-stamp{position:absolute;right:-36px;top:-39px;width:122px;height:122px;background:#e67d85;border:2px dashed #193e37;border-radius:50%;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;text-align:center;transform:rotate(12deg);font:7px "DM Mono";letter-spacing:.12em}.round-stamp b{font-size:25px}.flight-tag{position:absolute;left:-42px;bottom:-12px;background:#d3e6e2;padding:17px 19px 15px;box-shadow:5px 5px 0 #193e3720;transform:rotate(-7deg);display:grid;gap:7px}.flight-tag small,.flight-tag span{font:7px "DM Mono";letter-spacing:.13em}.flight-tag strong{font:21px/.9 "Paytone One";letter-spacing:-.04em}.hero-bottom{position:absolute;bottom:20px;left:7.5%;right:7.5%;display:flex;justify-content:space-between;font:8px "DM Mono";letter-spacing:.13em}.hero-star{position:absolute;color:#5688a1}.star-one{font-size:55px;top:17%;left:46%;transform:rotate(12deg)}.star-two{font-size:30px;right:4%;bottom:18%;color:#e67d85}.marquee{background:#e67d85;color:#193e37;overflow:hidden;white-space:nowrap;padding:16px 0;border-top:1px solid #193e37;border-bottom:1px solid #193e37}.marquee-track{display:flex;align-items:center;justify-content:space-around;gap:42px;min-width:max-content;animation:marquee 28s linear infinite;font:16px "Paytone One";letter-spacing:.05em}.marquee-track b{font-size:22px;color:#f6e8bd}@keyframes marquee{to{transform:translateX(-35%)}}.section-wrap{padding:105px 8.5%;position:relative}.section-topline{display:flex;justify-content:space-between;border-top:1px solid #193e3755;padding-top:13px;font:8px "DM Mono";letter-spacing:.14em}.section-topline b{color:#e2767f;font-size:15px;margin-left:8px}.intro{background:#d3e6e2;overflow:hidden}.intro-layout{display:grid;grid-template-columns:1.12fr .88fr;gap:9%;padding:75px 0 20px;align-items:center}.eyebrow{font:9px "DM Mono";letter-spacing:.16em}.intro-heading h2,.rooms-heading h2,.experience-header h2,.dining-copy h2,.booking-heading h2{font:clamp(55px,7vw,100px)/.9 "Paytone One";letter-spacing:-.075em;margin:25px 0;color:#193e37}.intro-heading h2 em,.rooms-heading h2 em,.experience-header h2 em,.dining-copy h2 em,.booking-heading h2 em{font-family:Fraunces,serif;font-weight:400;color:#e2767f;letter-spacing:-.08em}.scribble-arrow{font:55px "Fraunces";transform:rotate(25deg);margin:18px 0 0 20px;color:#e2767f}.intro-side{display:flex;flex-direction:column;align-items:flex-start;gap:27px}.postcard{background:#fffaf0;padding:10px 10px 0;box-shadow:7px 8px 0 #193e3718}.postcard-small{width:80%;transform:rotate(3deg);margin-left:8%}.postcard img{height:250px}.postcard-caption{display:flex;justify-content:space-between;align-items:center;padding:12px 3px 13px;font:7px "DM Mono";letter-spacing:.1em}.postcard-caption b{color:#e2767f;font-size:17px}.intro-note{max-width:375px;padding-left:17px;border-left:3px solid #e2767f}.note-number{font:8px "DM Mono";letter-spacing:.14em}.intro-note p{font:18px/1.55 Fraunces,serif}.underlink{display:inline-flex;gap:20px;align-items:center;font:8px "DM Mono";letter-spacing:.1em;border-bottom:1px solid #193e37;padding-bottom:9px;margin-top:8px}.underlink span{font-size:15px}.postmark{position:absolute;right:4%;bottom:28px;border:2px solid #e2767f;color:#e2767f;border-radius:50%;width:115px;height:115px;display:grid;place-content:center;text-align:center;font:10px/1.1 "DM Mono";letter-spacing:.1em;transform:rotate(14deg)}.postmark span{font-size:20px}.big-photo-section{height:650px;position:relative;overflow:hidden;border-top:10px solid #f6e8bd;border-bottom:10px solid #f6e8bd}.big-photo-section>img{transition:transform 1.4s}.big-photo-sticker{position:absolute;left:8%;top:13%;background:#f7d66c;width:130px;height:130px;border-radius:50%;display:grid;place-content:center;text-align:center;font:17px/1 "Paytone One";transform:rotate(-12deg);box-shadow:8px 8px 0 #193e3730}.big-photo-sticker b{font-size:24px;color:#e2767f}.big-photo-caption{position:absolute;bottom:0;left:0;right:0;background:#193e37;color:#f6e8bd;padding:15px 8%;display:flex;justify-content:space-between;font:8px "DM Mono";letter-spacing:.14em}.rooms{background:#f6e8bd}.rooms-heading{display:flex;justify-content:space-between;align-items:end;gap:8%;padding:70px 0 55px}.rooms-heading h2{margin:0}.rooms-heading p{max-width:310px;font:17px/1.5 Fraunces,serif}.room-cards{display:grid;grid-template-columns:1.05fr .85fr;gap:8%;align-items:start}.room-card-offset{margin-top:145px}.room-image-wrap{height:470px;position:relative;background:#d3e6e2;padding:9px;overflow:visible}.room-card-offset .room-image-wrap{height:390px;background:#ed9ca5}.room-image-wrap img{transition:transform 1s;overflow:hidden}.room-card:hover .room-image-wrap img{transform:scale(1.025)}.room-sticker{position:absolute;right:-24px;top:25px;background:#e67d85;color:#193e37;border:1px dashed #193e37;border-radius:50%;width:82px;height:82px;display:grid;place-content:center;text-align:center;font:10px/1.05 "Paytone One";transform:rotate(12deg)}.image-index{position:absolute;left:18px;bottom:18px;padding:9px 12px;background:#f6e8bd;font:8px "DM Mono"}.room-info{display:flex;justify-content:space-between;gap:12px;padding:20px 2px}.mono{font:8px "DM Mono";letter-spacing:.13em}.room-info h3{font:30px Fraunces,serif;margin:8px 0}.room-info p{font:12px/1.5 "DM Sans";max-width:260px;color:#52675e}.room-price{min-width:105px;font:7px "DM Mono";letter-spacing:.1em;text-align:right}.room-price b{font:20px Fraunces;display:block;margin:7px 0 0}.room-price small{font-size:7px}.room-price a{display:inline-grid;place-items:center;background:#f7d66c;width:32px;height:32px;border-radius:50%;margin-top:9px;font-size:17px}.bathroom-strip{display:grid;grid-template-columns:1.1fr .9fr;gap:7%;align-items:center;margin-top:100px;position:relative}.bathroom-strip img{height:460px;border:9px solid #fff9e9;box-shadow:8px 8px 0 #193e3718}.bathroom-strip h3{font:44px/1 Fraunces;margin:20px 0}.bathroom-strip h3 em{color:#e2767f}.bathroom-strip p{font:14px/1.7 "DM Sans";max-width:260px}.bathroom-seal{position:absolute;right:0;bottom:0;background:#f7d66c;width:94px;height:94px;border:1px dashed #193e37;border-radius:50%;display:grid;place-content:center;text-align:center;font:12px/1.05 "Paytone One";transform:rotate(9deg)}.experience-section{background:#ed9ca5;padding:100px 8.5% 35px;position:relative}.experience-header{display:flex;align-items:end;justify-content:space-between;gap:6%;margin-bottom:55px}.experience-header h2{margin-bottom:0}.experience-header p{font:17px/1.5 Fraunces;max-width:310px}.experience-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;align-items:start}.experience-card{height:490px;position:relative;overflow:hidden;border:8px solid #fff8e9;box-shadow:6px 7px 0 #193e371b}.experience-two{margin-top:70px}.experience-three{margin-top:25px}.experience-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#112c27c9,transparent 70%)}.experience-card img{transition:transform 1.1s}.experience-card:hover img{transform:scale(1.07) rotate(1deg)}.experience-card-text{position:absolute;z-index:1;bottom:24px;left:24px;right:24px;color:#fff}.experience-card-text span{font:8px "DM Mono";letter-spacing:.12em}.experience-card-text h3{font:35px/1 Fraunces;margin:15px 0 20px}.experience-card-text a{font:8px "DM Mono";letter-spacing:.13em;border-bottom:1px solid #fff;padding-bottom:7px}.experience-foot{display:flex;justify-content:space-between;padding-top:45px;font:8px "DM Mono";letter-spacing:.12em}.dining-section{background:#f6e8bd}.dining-layout{display:grid;grid-template-columns:1fr 1fr;gap:12%;align-items:center;padding:75px 3% 15px}.dining-photo{transform:rotate(-3deg);width:100%}.dining-photo img{height:420px}.dining-copy{position:relative}.dining-copy h2{font-size:clamp(60px,7vw,96px)}.dining-copy>p:not(.eyebrow){font:18px/1.6 Fraunces;max-width:390px}.button-blue{background:#7caec0;color:#193e37;margin-top:18px}.dining-doodle{position:absolute;right:3%;bottom:-15px;color:#e2767f;font:italic 35px Fraunces;transform:rotate(-12deg)}.roadtrip-section{background:#d4e7e6;padding:80px 8.5% 100px;position:relative;overflow:hidden}.roadtrip-top{display:flex;justify-content:space-between;border-top:1px solid #193e3760;padding-top:13px}.roadtrip-content{display:grid;grid-template-columns:.8fr 1.2fr;gap:10%;align-items:center;padding:70px 0 15px}.roadtrip-copy h2{font:clamp(55px,6.6vw,91px)/.9 "Paytone One";letter-spacing:-.07em;margin:25px 0}.roadtrip-copy h2 em{font-family:Fraunces;color:#e2767f;font-weight:400}.roadtrip-copy>p:not(.eyebrow){font:17px/1.55 Fraunces;max-width:360px}.map-card{background:#fbf5e6;border:1px solid #193e37;padding:16px;box-shadow:9px 9px 0 #193e3718;transform:rotate(1.5deg)}.map-top,.map-bottom{display:flex;justify-content:space-between;font:7px "DM Mono";letter-spacing:.1em;border-bottom:1px solid #193e3735;padding:8px 3px}.map-bottom{border:0;border-top:1px solid #193e3735}.map-art{height:310px;position:relative;background:repeating-linear-gradient(0deg,transparent 0 29px,#193e3710 30px),repeating-linear-gradient(90deg,transparent 0 29px,#193e3710 30px)}.map-art svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.map-art svg text{font:8px "DM Mono";fill:#193e37;letter-spacing:.08em}.route-line{fill:none;stroke:#e2767f;stroke-width:4;stroke-dasharray:7 8;stroke-linecap:round}.map-dot{fill:#f7d66c;stroke:#193e37;stroke-width:2}.map-star{fill:#7caec0}.map-compass{position:absolute;right:15px;top:15px;background:#f7d66c;width:38px;height:38px;border-radius:50%;display:grid;place-content:center;text-align:center;font:9px "DM Mono"}.route-ticket{position:absolute;bottom:25px;left:8.5%;width:205px;background:#e2767f;padding:15px 17px;transform:rotate(-7deg);box-shadow:5px 5px 0 #193e3720;display:grid;gap:6px}.route-ticket span,.route-ticket small{font:7px "DM Mono";letter-spacing:.14em}.route-ticket b{font:16px "Paytone One"}.route-ticket strong{position:absolute;right:14px;bottom:13px;font:8px "DM Mono"}.booking-section{display:grid;grid-template-columns:.9fr 1.1fr;background:#193e37;color:#f6e8bd;padding:100px 8.5%;gap:10%;position:relative}.booking-side{position:relative}.booking-heading{padding-top:90px}.booking-heading h2{font-size:clamp(55px,6.5vw,95px);color:#f6e8bd}.booking-heading h2 em{color:#ed9ca5}.booking-heading>p:not(.eyebrow){font:17px/1.6 Fraunces;max-width:320px}.booking-sticker{position:absolute;bottom:25px;left:8%;width:110px;height:110px;border-radius:50%;background:#f7d66c;color:#193e37;display:grid;place-content:center;text-align:center;font:18px/.9 "Paytone One";transform:rotate(-13deg)}.booking-sticker span{color:#e2767f;font-size:18px}.booking-form{background:#fff9e9;color:#193e37;padding:35px 36px;box-shadow:9px 9px 0 #0c2622}.form-header{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed #193e3760;padding-bottom:18px;font:9px "DM Mono";letter-spacing:.1em}.form-header b{color:#e2767f;font-weight:400}.booking-form label{display:block;font:8px "DM Mono";letter-spacing:.1em;margin:24px 0 0}.booking-form input,.booking-form select{display:block;width:100%;padding:12px 0 10px;border:0;border-bottom:1px solid #193e3755;background:transparent;color:#193e37;font:13px "DM Sans";outline:none}.booking-form input:focus,.booking-form select:focus{border-bottom-color:#e2767f}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:22px}.submit-button{width:100%;margin-top:30px;padding:16px 20px;border:0;border-radius:30px;background:#ed9ca5;color:#193e37;display:flex;justify-content:space-between;align-items:center;cursor:pointer;font:9px "DM Mono";letter-spacing:.1em;transition:background .3s,transform .3s}.submit-button:hover{background:#f7d66c;transform:translateY(-3px)}.submit-button b{font-size:18px}.form-note{font:7px/1.6 "DM Mono";color:#718078;margin-top:14px}.form-message{font:12px/1.5 "DM Sans";color:#e2767f;min-height:18px}.last-postcard{height:570px;position:relative;margin:0;background:#f6e8bd;padding:40px 7.5%}.last-postcard>img{border:12px solid #fff9e9;box-shadow:10px 12px 0 #193e3720}.last-postcard-overlay{position:absolute;left:16%;top:25%;color:white;text-shadow:0 2px 20px #0005}.last-postcard-overlay>span{font:9px "DM Mono";letter-spacing:.18em}.last-postcard-overlay h2{font:clamp(55px,7vw,95px)/.9 "Paytone One";letter-spacing:-.07em;margin:22px 0}.last-postcard-overlay h2 em{font-family:Fraunces;font-weight:400}.last-postcard-overlay>b{font:9px "DM Mono";letter-spacing:.12em}.postcard-address{position:absolute;right:10%;top:17%;background:#fff9e9;color:#193e37;padding:13px 15px;display:grid;gap:12px;transform:rotate(5deg);font:7px/1.5 "DM Mono";letter-spacing:.1em}.footer{background:#e67d85;padding:55px 8.5% 20px;color:#193e37}.footer-top{display:flex;justify-content:space-between;align-items:center;padding-bottom:45px}.footer-logo{font:44px/.82 "Paytone One";letter-spacing:-.08em}.footer-logo em{font-family:Fraunces;font-weight:400}.footer-logo span{color:#f7d66c;font-size:28px;vertical-align:top}.footer-top p{font:12px/1.5 "DM Mono";letter-spacing:.1em}.footer-back{font:8px "DM Mono";letter-spacing:.12em;border-bottom:1px solid #193e37;padding-bottom:8px}.footer-bottom{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #193e3755;padding-top:17px;font:7px "DM Mono";letter-spacing:.1em}.reveal{opacity:0;transform:translateY(32px);transition:opacity .85s ease,transform .95s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:none}
+@media(max-width:900px){.hero{grid-template-columns:1fr;gap:25px;padding-top:55px;min-height:0;padding-bottom:85px}.hero-copy{padding:30px 0 5px}.hero h1{font-size:clamp(86px,16vw,140px);margin:25px 0 18px}.hero-photo-wrap{justify-self:center;width:88%;margin:12px 6% 20px}.photo-frame{height:390px}.hero-star{display:none}.intro-layout{gap:4%}.room-image-wrap{height:390px}.experience-card{height:420px}.roadtrip-content{gap:5%}.booking-section{gap:5%}}
+@media(max-width:700px){.topline{padding:0 5%;font-size:7px}.topline-center{display:none}.header{height:72px;padding:0 5%}.menu-button{display:flex;flex-direction:column;gap:5px;background:none;border:0;padding:10px}.menu-button span{width:25px;height:2px;background:#193e37}.navigation{display:none;position:absolute;top:71px;left:0;right:0;padding:25px 7%;background:#d3e6e2;flex-direction:column;align-items:flex-start;gap:22px;border-bottom:1px solid #193e37}.navigation.open{display:flex}.hero{padding:40px 6% 75px}.hero h1{font-size:clamp(78px,19vw,124px)}.hero-description{font-size:15px}.hero-photo-wrap{width:92%;margin:10px 4% 25px;padding:9px 9px 37px}.photo-frame{height:300px}.round-stamp{width:90px;height:90px;right:-23px;top:-25px;font-size:6px}.round-stamp b{font-size:18px}.flight-tag{left:-20px;bottom:-6px;padding:12px}.flight-tag strong{font-size:17px}.hero-bottom{left:6%;right:6%;font-size:6px}.hero-bottom span:nth-child(2){display:none}.marquee{padding:12px 0}.marquee-track{font-size:13px;gap:24px}.section-wrap{padding:70px 6%}.section-topline{font-size:7px}.intro-layout{grid-template-columns:1fr;padding-top:50px;gap:30px}.intro-heading h2,.rooms-heading h2,.experience-header h2,.dining-copy h2,.booking-heading h2{font-size:clamp(55px,13vw,78px)}.postcard-small{width:84%;margin-left:5%}.postcard img{height:220px}.intro-note p{font-size:16px}.postmark{width:85px;height:85px;font-size:8px;right:2%;bottom:10px}.big-photo-section{height:440px}.big-photo-sticker{width:95px;height:95px;font-size:13px}.big-photo-caption{padding:12px 6%;font-size:6px}.rooms-heading{display:block;padding:50px 0 35px}.rooms-heading p{font-size:15px}.room-cards{grid-template-columns:1fr;gap:45px}.room-card-offset{margin-top:0}.room-image-wrap,.room-card-offset .room-image-wrap{height:380px}.room-info h3{font-size:25px}.bathroom-strip{grid-template-columns:1fr;margin-top:55px;gap:25px}.bathroom-strip img{height:340px}.bathroom-strip h3{font-size:38px}.bathroom-seal{width:75px;height:75px;font-size:10px;right:2px;bottom:3px}.experience-section{padding:70px 6% 25px}.experience-header{display:block;margin-bottom:32px}.experience-header p{font-size:15px}.experience-grid{grid-template-columns:1fr;gap:20px}.experience-card{height:430px;margin:0!important}.experience-card-text h3{font-size:34px}.experience-foot{font-size:6px;padding-top:25px}.dining-layout{grid-template-columns:1fr;gap:38px;padding:55px 0 0}.dining-photo{width:90%;margin-left:4%}.dining-photo img{height:290px}.dining-copy>p:not(.eyebrow){font-size:16px}.dining-doodle{right:4%;bottom:0}.roadtrip-section{padding:65px 6% 115px}.roadtrip-content{grid-template-columns:1fr;gap:35px;padding-top:50px}.roadtrip-copy h2{font-size:clamp(55px,13vw,75px)}.map-art{height:250px}.route-ticket{left:6%;bottom:15px;width:175px}.booking-section{grid-template-columns:1fr;padding:65px 6%;gap:35px}.booking-heading{padding-top:45px}.booking-sticker{right:4%;left:auto;bottom:-35px;width:80px;height:80px;font-size:14px}.booking-form{padding:25px 20px}.form-header{font-size:7px}.form-row{gap:12px}.last-postcard{height:420px;padding:25px 5%}.last-postcard>img{border-width:7px}.last-postcard-overlay{left:11%;top:32%}.last-postcard-overlay h2{font-size:55px}.postcard-address{right:8%;top:12%;font-size:6px}.footer{padding:45px 6% 18px}.footer-top{display:grid;grid-template-columns:1fr 1fr;gap:25px}.footer-logo{font-size:36px}.footer-back{justify-self:start}.footer-bottom{flex-direction:column;font-size:6px;gap:8px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+
+
+/* =========================================================
+   VERSION 04 — LUXE TRAVEL EDITORIAL
+   Keeps the Version 03 layout and palette, refining the
+   typography, paper surfaces, contrast and decorative marks.
+   ========================================================= */
+
+:root {
+  --ink: #193e37;
+  --paper: #f6e8bd;
+  --rose: #e67d85;
+  --blue: #7caec0;
+  --pale-blue: #d3e6e2;
+  --butter: #f7d66c;
+  --grain: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxODAiIGhlaWdodD0iMTgwIj48ZmlsdGVyIGlkPSJuIj48ZmVUdXJidWxlbmNlIHR5cGU9ImZyYWN0YWxOb2lzZSIgYmFzZUZyZXF1ZW5jeT0iLjgyIiBudW1PY3RhdmVzPSIzIiBzdGl0Y2hUaWxlcz0ic3RpdGNoIi8+PGZlQ29sb3JNYXRyaXggdHlwZT0ic2F0dXJhdGUiIHZhbHVlcz0iMCIvPjxmZUNvbXBvbmVudFRyYW5zZmVyPjxmZUZ1bmNBIHR5cGU9InRhYmxlIiB0YWJsZVZhbHVlcz0iMCAuMTMiLz48L2ZlQ29tcG9uZW50VHJhbnNmZXI+PC9maWx0ZXI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsdGVyPSJ1cmwoJTIzbikiIG9wYWNpdHk9Ii4xNSIvPjwvc3ZnPg==");
+  --editorial-serif: "Cormorant Garamond", "Fraunces", serif;
+}
+
+body {
+  background-color: var(--paper);
+  background-image: var(--grain), linear-gradient(var(--paper), var(--paper));
+  background-size: 180px 180px, auto;
+}
+
+.topline {
+  letter-spacing: .16em;
+  background-color: #16372f;
+}
+
+.header {
+  background-image: var(--grain), linear-gradient(#f6e8bd,#f6e8bd);
+  border-bottom-color: #8c765040;
+}
+
+.brand-symbol {
+  border-width: 1px;
+  background: #f8edcf;
+  box-shadow: inset 0 0 0 3px #f8edcf, inset 0 0 0 4px #193e3725;
+}
+
+.navigation {
+  gap: clamp(17px, 2.4vw, 34px);
+  letter-spacing: .14em;
+}
+
+.nav-cta {
+  border-radius: 2px;
+  border: 1px solid #193e37;
+  box-shadow: 3px 3px 0 #193e3715;
+  padding: 14px 19px;
+  background: #ed9ca5;
+}
+
+.hero {
+  background-image: var(--grain), linear-gradient(#f6e8bd,#f6e8bd);
+}
+
+.hero h1 {
+  font-family: var(--editorial-serif);
+  font-weight: 600;
+  font-size: clamp(104px, 12vw, 176px);
+  line-height: .72;
+  letter-spacing: -.085em;
+  text-transform: uppercase;
+}
+
+.hero h1 em {
+  font-family: var(--editorial-serif);
+  font-weight: 400;
+  font-style: italic;
+  text-transform: none;
+  letter-spacing: -.095em;
+}
+
+.hero-description {
+  font-family: var(--editorial-serif);
+  font-size: 21px;
+  line-height: 1.35;
+}
+
+.eyebrow-pill {
+  background: #fbf3de;
+  border-color: #193e3780;
+  box-shadow: 3px 3px 0 #193e3710;
+}
+
+.button {
+  border-radius: 2px;
+  border: 1px solid #193e37;
+  letter-spacing: .14em;
+}
+
+.button-dark {
+  box-shadow: 4px 4px 0 #193e3720;
+}
+
+.hero-photo-wrap {
+  background-image: var(--grain), linear-gradient(#fff9e9,#fff9e9);
+  border: 1px solid #bcae8c;
+  box-shadow: 10px 12px 0 #193e3718, 0 18px 50px #193e3710;
+  transform: rotate(1.15deg);
+}
+
+.photo-frame {
+  border: 1px solid #e8ddc4;
+}
+
+.photo-label {
+  background: #f6e8bd;
+  border-top: 1px solid #193e3730;
+  border-right: 1px solid #193e3730;
+}
+
+.round-stamp {
+  background: #193e37;
+  color: #f6e8bd;
+  border: 1px solid #d5bd79;
+  outline: 1px dashed #d5bd79;
+  outline-offset: -7px;
+  box-shadow: 4px 5px 0 #193e3720;
+}
+
+.round-stamp b {
+  color: #e8bd70;
+}
+
+.flight-tag {
+  background-image: var(--grain), linear-gradient(#d3e6e2,#d3e6e2);
+  border: 1px solid #193e3740;
+  box-shadow: 5px 6px 0 #193e3718;
+}
+
+.hero-bottom {
+  color: #49675f;
+}
+
+.marquee {
+  background-image: var(--grain), linear-gradient(#193e37,#193e37);
+  color: #f6e8bd;
+  padding: 13px 0;
+  border-color: #d0b77a;
+}
+
+.marquee-track {
+  font-family: "DM Mono", monospace;
+  font-size: 12px;
+  letter-spacing: .18em;
+}
+
+.marquee-track b {
+  color: #e7bd72;
+  font-size: 18px;
+}
+
+.intro {
+  background-image: var(--grain), linear-gradient(#d3e6e2,#d3e6e2);
+}
+
+.intro-heading h2,
+.rooms-heading h2,
+.experience-header h2,
+.dining-copy h2,
+.booking-heading h2 {
+  font-family: var(--editorial-serif);
+  font-weight: 600;
+  letter-spacing: -.065em;
+  line-height: .83;
+}
+
+.intro-heading h2 {
+  font-size: clamp(70px, 8.3vw, 118px);
+}
+
+.intro-heading h2 em,
+.rooms-heading h2 em,
+.experience-header h2 em,
+.dining-copy h2 em,
+.booking-heading h2 em {
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: -.075em;
+}
+
+.intro-note p,
+.rooms-heading p,
+.bathroom-strip p,
+.experience-header p,
+.dining-copy>p:not(.eyebrow),
+.roadtrip-copy>p:not(.eyebrow),
+.booking-heading>p:not(.eyebrow) {
+  font-family: var(--editorial-serif);
+  font-size: 20px;
+  line-height: 1.35;
+}
+
+.postcard {
+  background-image: var(--grain), linear-gradient(#fffaf0,#fffaf0);
+  border: 1px solid #b9a982;
+  box-shadow: 5px 7px 0 #193e3715, 0 12px 25px #193e370b;
+}
+
+.postcard-caption {
+  font-family: "DM Mono", monospace;
+  color: #52635a;
+}
+
+.postmark {
+  border: 1px solid #b45b63;
+  outline: 1px dashed #b45b63;
+  outline-offset: 4px;
+  background: #f6e8bdcc;
+  font-family: "DM Mono", monospace;
+}
+
+.big-photo-section {
+  border-top: 8px solid #f6e8bd;
+  border-bottom: 8px solid #f6e8bd;
+}
+
+.big-photo-sticker {
+  background: #f7d66c;
+  border: 1px solid #8d7442;
+  outline: 1px dashed #8d7442;
+  outline-offset: -6px;
+  box-shadow: 5px 6px 0 #193e3720;
+  font-family: "DM Mono", monospace;
+  font-size: 13px;
+  letter-spacing: .04em;
+}
+
+.rooms {
+  background-image: var(--grain), linear-gradient(#f6e8bd,#f6e8bd);
+}
+
+.rooms-heading h2 {
+  font-size: clamp(72px, 8vw, 112px);
+}
+
+.room-image-wrap {
+  border: 1px solid #a68e6245;
+  box-shadow: 5px 7px 0 #193e3712;
+}
+
+.room-sticker {
+  background: #193e37;
+  color: #f6e8bd;
+  border: 1px solid #d7bd77;
+  outline: 1px dashed #d7bd77;
+  outline-offset: -6px;
+  font-family: "DM Mono", monospace;
+  font-size: 8px;
+  letter-spacing: .1em;
+  box-shadow: 3px 4px 0 #193e3720;
+}
+
+.room-info h3,
+.bathroom-strip h3,
+.experience-card-text h3,
+.journal-grid h3 {
+  font-family: var(--editorial-serif);
+  font-weight: 500;
+  letter-spacing: -.025em;
+}
+
+.room-info h3 {
+  font-size: 37px;
+}
+
+.room-price {
+  color: #63736a;
+}
+
+.room-price b {
+  font-family: var(--editorial-serif);
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.room-price a {
+  background: #193e37;
+  color: #f6e8bd;
+  transition: transform .3s, background .3s;
+}
+
+.room-price a:hover {
+  background: #e2767f;
+  transform: rotate(45deg);
+}
+
+.bathroom-strip img {
+  border: 8px solid #fff9e9;
+  outline: 1px solid #b9a982;
+  box-shadow: 7px 8px 0 #193e3715;
+}
+
+.bathroom-seal {
+  background: #f7d66c;
+  border: 1px solid #8d7442;
+  outline: 1px dashed #8d7442;
+  outline-offset: -6px;
+  font: 9px/1.1 "DM Mono", monospace;
+  letter-spacing: .09em;
+}
+
+.experience-section {
+  background-image: var(--grain), linear-gradient(#193e37,#193e37);
+  color: #f6e8bd;
+  border-top: 1px solid #d6bd7e;
+  border-bottom: 1px solid #d6bd7e;
+}
+
+.experience-header h2 {
+  color: #f6e8bd;
+  font-size: clamp(72px, 8vw, 112px);
+}
+
+.experience-header h2 em {
+  color: #ed9ca5;
+}
+
+.experience-header p {
+  color: #d3e6e2;
+}
+
+.experience-card {
+  border: 1px solid #d5bd79;
+  outline: 1px solid #d5bd7940;
+  outline-offset: 5px;
+  box-shadow: 0 12px 25px #071e1b40;
+}
+
+.experience-card:after {
+  background: linear-gradient(0deg,#102a24e8,transparent 76%);
+}
+
+.experience-card-text h3 {
+  font-size: 39px;
+  line-height: .95;
+}
+
+.experience-card-text span {
+  color: #f7d66c;
+}
+
+.experience-foot {
+  color: #d3e6e2;
+}
+
+.dining-section {
+  background-image: var(--grain), linear-gradient(#f6e8bd,#f6e8bd);
+}
+
+.dining-copy h2 {
+  font-size: clamp(72px, 8vw, 112px);
+}
+
+.dining-photo {
+  border: 1px solid #b9a982;
+  box-shadow: 7px 8px 0 #193e3715;
+}
+
+.button-blue {
+  border-color: #193e37;
+  background: #7caec0;
+}
+
+.dining-doodle {
+  font-family: var(--editorial-serif);
+  font-size: 40px;
+}
+
+.roadtrip-section {
+  background-image: var(--grain), linear-gradient(#d3e6e2,#d3e6e2);
+}
+
+.roadtrip-copy h2 {
+  font-family: var(--editorial-serif);
+  font-weight: 600;
+  font-size: clamp(72px, 8vw, 112px);
+  line-height: .82;
+  letter-spacing: -.065em;
+}
+
+.roadtrip-copy h2 em {
+  font-weight: 400;
+}
+
+.map-card {
+  background-image: var(--grain), linear-gradient(#fbf5e6,#fbf5e6);
+  border: 1px solid #b9a982;
+  box-shadow: 7px 8px 0 #193e3715, 0 15px 40px #193e370b;
+}
+
+.route-ticket {
+  background-image: var(--grain), linear-gradient(#e67d85,#e67d85);
+  border: 1px solid #9a5555;
+  box-shadow: 4px 5px 0 #193e3718;
+}
+
+.booking-section {
+  background-image: var(--grain), linear-gradient(#193e37,#193e37);
+  border-top: 1px solid #d6bd7e;
+}
+
+.booking-heading h2 {
+  font-size: clamp(72px, 8vw, 112px);
+}
+
+.booking-form {
+  background-image: var(--grain), linear-gradient(#fff9e9,#fff9e9);
+  border: 1px solid #d8c99e;
+  box-shadow: 7px 8px 0 #0c2622, 0 18px 45px #06191550;
+}
+
+.submit-button {
+  border-radius: 2px;
+  border: 1px solid #193e37;
+  letter-spacing: .15em;
+}
+
+.last-postcard {
+  background-image: var(--grain), linear-gradient(#f6e8bd,#f6e8bd);
+}
+
+.last-postcard>img {
+  border: 9px solid #fff9e9;
+  outline: 1px solid #b9a982;
+  box-shadow: 9px 10px 0 #193e3718;
+}
+
+.postcard-address {
+  border: 1px solid #b9a982;
+  background-image: var(--grain), linear-gradient(#fff9e9,#fff9e9);
+  box-shadow: 4px 5px 0 #193e3715;
+}
+
+.footer {
+  background-image: var(--grain), linear-gradient(#e67d85,#e67d85);
+  border-top: 1px solid #193e37;
+}
+
+.footer-logo {
+  font-family: var(--editorial-serif);
+  font-weight: 600;
+  letter-spacing: -.05em;
+}
+
+.footer-logo em {
+  font-style: italic;
+  font-weight: 400;
+}
+
+.footer-back {
+  border-bottom-color: #193e37;
+}
+
+.reveal {
+  transition: opacity 1.05s ease, transform 1.15s cubic-bezier(.16,1,.3,1);
+}
+
+@media (max-width: 900px) {
+  .hero h1 { font-size: clamp(100px, 15vw, 145px); }
+  .intro-heading h2,.rooms-heading h2,.experience-header h2,
+  .dining-copy h2,.booking-heading h2,.roadtrip-copy h2 {
+    font-size: clamp(68px, 10vw, 95px);
+  }
+}
+
+@media (max-width: 700px) {
+  .hero h1 { font-size: clamp(80px, 19vw, 122px); }
+  .intro-heading h2,.rooms-heading h2,.experience-header h2,
+  .dining-copy h2,.booking-heading h2,.roadtrip-copy h2 {
+    font-size: clamp(62px, 14vw, 82px);
+  }
+  .experience-card-text h3 { font-size: 36px; }
+  .room-info h3 { font-size: 31px; }
+  .marquee-track { font-size: 11px; }
+}
+
+
+/* VERSION 05 — more explicit road-trip / concierge identity */
+.concierge-section {
+  background: #f6e8bd;
+  background-image: var(--grain), linear-gradient(#f6e8bd,#f6e8bd);
+  padding: 88px 8.5% 80px;
+  position: relative;
+  overflow: hidden;
+  border-top: 1px solid #193e3740;
+}
+.concierge-top {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-top:1px solid #193e3760;
+  padding-top:13px;
+  font:8px "DM Mono";
+  letter-spacing:.14em;
+}
+.concierge-layout {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10%;
+  align-items:center;
+  padding:70px 3% 55px;
+}
+.concierge-art {
+  min-height:560px;
+  position:relative;
+  background:#d3e6e2;
+  border:1px solid #193e37;
+  box-shadow:10px 11px 0 #193e3718;
+  display:flex;
+  align-items:flex-end;
+  justify-content:center;
+  overflow:hidden;
+}
+.concierge-art:before {
+  content:"";
+  position:absolute;
+  left:-15%;right:-15%;bottom:-22%;
+  height:55%;
+  border-radius:50% 50% 0 0;
+  background:#e5d7a9;
+}
+.concierge-art-sun {
+  position:absolute;
+  width:170px;height:170px;border-radius:50%;
+  right:8%;top:10%;
+  background:#f7d66c;
+}
+.concierge-art img {
+  position:relative;
+  z-index:1;
+  width:min(73%,390px);
+  height:auto;
+  max-height:520px;
+  object-fit:contain;
+  object-position:bottom;
+  filter:drop-shadow(8px 8px 0 #193e3715);
+  transform-origin:50% 90%;
+  animation:porter-arrive 1.4s cubic-bezier(.16,1,.3,1) both;
+}
+@keyframes porter-arrive {
+  from {opacity:0;transform:translateY(35px) rotate(-3deg)}
+  to {opacity:1;transform:translateY(0) rotate(0)}
+}
+.concierge-art-kicker {
+  position:absolute;top:22px;left:25px;z-index:2;
+  font:8px "DM Mono";letter-spacing:.16em;
+}
+.concierge-art-ticket {
+  position:absolute;z-index:3;left:22px;bottom:22px;
+  width:138px;padding:12px 14px;
+  background:#e67d85;border:1px solid #193e37;
+  box-shadow:4px 4px 0 #193e3725;
+  transform:rotate(-5deg);
+  display:grid;gap:6px;
+}
+.concierge-art-ticket small,.concierge-art-ticket span {
+  font:6px "DM Mono";letter-spacing:.12em;
+}
+.concierge-art-ticket strong {
+  font:20px/ .9 "Paytone One";letter-spacing:-.04em;
+}
+.concierge-art-stamp {
+  position:absolute;right:20px;bottom:24px;z-index:3;
+  width:72px;height:72px;border-radius:50%;
+  border:1px dashed #193e37;background:#f6e8bd;
+  display:grid;place-content:center;text-align:center;
+  font:10px/1.05 "DM Mono";transform:rotate(11deg);
+}
+.concierge-copy h2 {
+  font:clamp(70px,8vw,112px)/.8 "Cormorant Garamond",serif;
+  font-weight:600;letter-spacing:-.07em;margin:28px 0;
+}
+.concierge-copy h2 em {color:#e2767f;font-weight:400}
+.concierge-lead {
+  font:22px/1.3 "Cormorant Garamond",serif;
+  max-width:440px;margin:0 0 18px;
+}
+.concierge-small {
+  font:12px/1.8 "DM Sans",sans-serif;
+  color:#68746a;max-width:380px;margin-bottom:26px;
+}
+.concierge-bottom {
+  min-height:220px;
+  position:relative;
+  display:grid;
+  grid-template-columns: .7fr 1.7fr .55fr;
+  gap:10px;align-items:center;
+  background:#193e37;color:#f6e8bd;
+  padding:18px 24px;
+  border:1px solid #d5bd79;
+  box-shadow:7px 8px 0 #193e3715;
+}
+.concierge-label {
+  display:grid;gap:8px;
+  font:8px "DM Mono";letter-spacing:.13em;
+  line-height:1.55;
+}
+.concierge-label b {
+  font:17px "Paytone One";letter-spacing:-.03em;color:#f7d66c;
+}
+.concierge-bottom img {
+  height:205px;width:100%;object-fit:contain;
+  transition:transform .7s cubic-bezier(.2,.7,.2,1);
+}
+.concierge-bottom:hover img {transform:translateX(7px) scale(1.025)}
+.key-tag {
+  width:90px;height:116px;justify-self:end;
+  background:#e67d85;color:#193e37;
+  clip-path:polygon(0 0,100% 0,100% 82%,50% 100%,0 82%);
+  display:flex;flex-direction:column;justify-content:center;align-items:center;
+  gap:5px;text-align:center;transform:rotate(6deg);
+  filter:drop-shadow(4px 5px 0 #06191550);
+}
+.key-tag small,.key-tag span {font:6px "DM Mono";letter-spacing:.1em}
+.key-tag strong {font:28px "Paytone One"}
+.booking-section .booking-side .mono {color:#d3e6e2}
+@media(max-width:900px) {
+  .concierge-layout {gap:6%;padding-left:0;padding-right:0}
+  .concierge-art {min-height:480px}
+  .concierge-copy h2 {font-size:clamp(65px,9vw,95px)}
+  .concierge-bottom {grid-template-columns:.75fr 1.5fr .45fr}
+}
+@media(max-width:700px) {
+  .concierge-section {padding:65px 6% 60px}
+  .concierge-top {font-size:6px;gap:12px}
+  .concierge-top span:last-child {text-align:right}
+  .concierge-layout {grid-template-columns:1fr;gap:38px;padding:48px 0 45px}
+  .concierge-art {min-height:430px}
+  .concierge-art img {width:75%;max-height:405px}
+  .concierge-copy h2 {font-size:clamp(70px,17vw,95px)}
+  .concierge-lead {font-size:20px}
+  .concierge-bottom {grid-template-columns:1fr 1fr;padding:15px;min-height:190px}
+  .concierge-bottom img {grid-column:1/-1;grid-row:2;height:150px}
+  .concierge-label {grid-column:1;grid-row:1}
+  .key-tag {grid-column:2;grid-row:1;width:70px;height:92px}
+}
+@media(prefers-reduced-motion:reduce) {
+  .concierge-art img {animation:none}
+}
+
+
+/* VERSION 06 — real travel photography */
+.concierge-art {
+  background: #e8d9be;
+  background-image: var(--grain), linear-gradient(#e8d9be,#e8d9be);
+}
+.concierge-art > img {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: cover;
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  transform: none;
+  filter: none;
+}
+.concierge-art:before {
+  display:none;
+}
+.concierge-art-sun {
+  display:none;
+}
+.concierge-art:after {
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:1;
+  background:linear-gradient(180deg,rgba(25,62,55,.03),rgba(25,62,55,.30));
+  pointer-events:none;
+}
+.concierge-art-kicker {
+  z-index:3;
+  background:#f6e8bd;
+  padding:9px 11px;
+}
+.concierge-art-ticket {
+  z-index:3;
+}
+.concierge-art-stamp {
+  z-index:3;
+}
+.concierge-art img {
+  animation:none;
+}
+.concierge-bottom img {
+  object-fit:cover;
+  height:205px;
+  min-height:160px;
+  border:7px solid #fff9e9;
+  box-shadow:5px 5px 0 #071e1b45;
+  transform:rotate(-1.5deg);
+}
+.concierge-bottom:hover img {
+  transform:rotate(0) scale(1.015);
+}
+.roadtrip-content {
+  grid-template-columns:.72fr .9fr 1.18fr;
+  gap:4%;
+  align-items:center;
+}
+.roadtrip-destination {
+  background:#fff9e9;
+  padding:9px 9px 0;
+  border:1px solid #b9a982;
+  box-shadow:6px 7px 0 #193e3715;
+  transform:rotate(-2deg);
+}
+.roadtrip-destination img {
+  height:330px;
+}
+.destination-caption {
+  display:flex;
+  flex-direction:column;
+  gap:7px;
+  padding:12px 4px 13px;
+  font:7px "DM Mono";
+  letter-spacing:.1em;
+}
+.destination-caption b {
+  font-size:8px;
+  font-weight:500;
+}
+.map-card {
+  transform:rotate(1deg);
+}
+.beach-club-feature {
+  margin:56px 0 0;
+  min-height:420px;
+  position:relative;
+  border:9px solid #fff9e9;
+  outline:1px solid #b9a982;
+  box-shadow:7px 8px 0 #193e3715;
+  overflow:hidden;
+}
+.beach-club-feature > img {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  transition:transform 1.2s cubic-bezier(.2,.7,.2,1);
+}
+.beach-club-feature:hover > img {
+  transform:scale(1.035);
+}
+.beach-club-feature:after {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(90deg,rgba(18,45,40,.72),rgba(18,45,40,.05) 72%);
+}
+.beach-club-copy {
+  position:absolute;
+  z-index:2;
+  left:6%;
+  top:50%;
+  transform:translateY(-50%);
+  color:#fff9e9;
+}
+.beach-club-copy span {
+  font:8px "DM Mono";
+  letter-spacing:.16em;
+}
+.beach-club-copy h3 {
+  font:clamp(46px,6vw,78px)/.87 "Cormorant Garamond",serif;
+  font-weight:600;
+  letter-spacing:-.05em;
+  margin:20px 0 25px;
+}
+.beach-club-copy h3 em {
+  color:#f7d66c;
+  font-weight:400;
+}
+.beach-club-copy a {
+  font:8px "DM Mono";
+  letter-spacing:.15em;
+  border-bottom:1px solid #fff9e9;
+  padding-bottom:9px;
+}
+.beach-club-sticker {
+  z-index:2;
+  position:absolute;
+  right:5%;
+  top:10%;
+  width:92px;
+  height:92px;
+  display:grid;
+  place-content:center;
+  text-align:center;
+  border-radius:50%;
+  background:#f7d66c;
+  color:#193e37;
+  border:1px dashed #193e37;
+  outline:1px solid #f7d66c;
+  outline-offset:4px;
+  font:12px/1.05 "DM Mono";
+  transform:rotate(9deg);
+}
+@media(max-width:900px) {
+  .roadtrip-content {
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+  }
+  .roadtrip-copy {grid-column:1/-1}
+  .roadtrip-destination img {height:290px}
+}
+@media(max-width:700px) {
+  .concierge-art {min-height:400px}
+  .concierge-art > img {height:100%;width:100%;max-height:none;object-fit:cover}
+  .concierge-bottom img {
+    height:160px;
+    min-height:130px;
+    object-fit:cover;
+  }
+  .roadtrip-content {grid-template-columns:1fr;gap:30px}
+  .roadtrip-copy {grid-column:auto}
+  .roadtrip-destination {width:90%;margin:0 auto}
+  .roadtrip-destination img {height:290px}
+  .map-card {width:100%}
+  .beach-club-feature {min-height:390px;margin-top:38px}
+  .beach-club-copy {left:7%;right:7%}
+  .beach-club-copy h3 {font-size:57px}
+  .beach-club-sticker {width:72px;height:72px;font-size:10px;right:5%;top:6%}
+}
+
+
+/* VERSION 07 — minimal travel mood
+   A quieter interpretation of the travel references:
+   more negative space, fewer props, restrained pastel stars,
+   real photography and a clearer luxury/editorial rhythm.
+*/
+body {
+  background:#faf5dc;
+  color:#262823;
+}
+.topline {
+  background:#242923;
+  color:#f8f2d8;
+}
+.topline b {color:#b4c8ad}
+.header {
+  background:#faf5dc;
+  border-bottom:1px solid #26282328;
+}
+.brand-symbol {
+  border:1px solid #262823;
+  background:transparent;
+  box-shadow:none;
+}
+.brand-symbol span {color:#d8aeb0}
+.navigation {color:#262823}
+.nav-cta {
+  border:1px solid #262823;
+  background:transparent;
+  border-radius:0;
+  box-shadow:none;
+  padding:13px 17px;
+}
+.nav-cta:hover {
+  background:#dbe7db;
+  transform:none;
+}
+.hero {
+  background:#faf5dc;
+  min-height:760px;
+  padding-top:65px;
+  padding-bottom:78px;
+  grid-template-columns:.92fr 1.08fr;
+  gap:5%;
+}
+.hero-sky {
+  width:280px;height:280px;
+  top:-145px;right:4%;
+  background:#e4e6d1;
+  opacity:.75;
+}
+.eyebrow-pill {
+  border:0;
+  border-bottom:1px solid #26282355;
+  border-radius:0;
+  padding:0 0 12px;
+  background:transparent;
+  box-shadow:none;
+  font-size:8px;
+  letter-spacing:.19em;
+}
+.eyebrow-pill span {color:#6e9fb7}
+.hero h1 {
+  font-family:"Paytone One",sans-serif;
+  color:#272923;
+  font-size:clamp(78px,9vw,135px);
+  line-height:.83;
+  letter-spacing:-.085em;
+  margin:36px 0 27px;
+}
+.hero h1 em {
+  color:#6f9fb4;
+  font-family:"Paytone One",sans-serif;
+  font-size:.83em;
+  font-style:normal;
+  letter-spacing:-.09em;
+  text-transform:uppercase;
+}
+.period {color:#d8aeb0}
+.hero-description {
+  font:20px/1.35 "Cormorant Garamond",serif;
+  max-width:340px;
+  color:#4f554d;
+}
+.button {
+  border-radius:0;
+  box-shadow:none;
+  border:1px solid #262823;
+  letter-spacing:.15em;
+}
+.button:hover {
+  box-shadow:none;
+  transform:translateY(-2px);
+}
+.button-dark {
+  background:#262823;
+  color:#faf5dc;
+}
+.hero-photo-wrap {
+  padding:0;
+  border:0;
+  background:transparent;
+  box-shadow:none;
+  transform:none;
+  position:relative;
+}
+.photo-frame {
+  height:540px;
+  overflow:hidden;
+  border:0;
+}
+.hero-photo {
+  object-position:center;
+}
+.photo-label {
+  background:#faf5dc;
+  color:#262823;
+  font-size:7px;
+  letter-spacing:.16em;
+  border:0;
+  padding:10px 13px;
+}
+.round-stamp,.flight-tag,.hero-star {display:none!important}
+.hero-photo-wrap:after {
+  content:"✳";
+  position:absolute;
+  right:-22px;
+  bottom:-27px;
+  color:#d8aeb0;
+  font-size:66px;
+  line-height:1;
+  z-index:2;
+}
+.hero-bottom {
+  color:#555d53;
+  font-size:7px;
+  letter-spacing:.16em;
+}
+.marquee {
+  background:#242923;
+  color:#faf5dc;
+  border:0;
+  padding:10px 0;
+}
+.marquee-track {
+  font:9px "DM Mono",monospace;
+  letter-spacing:.2em;
+}
+.marquee-track b {
+  color:#b4c8ad;
+  font-size:13px;
+}
+.section-wrap {padding-top:115px;padding-bottom:115px}
+.section-topline {
+  border-top:1px solid #26282355;
+  color:#55594f;
+}
+.section-topline b {color:#6f9fb4}
+.intro {
+  background:#e7eadb;
+}
+.intro-layout {
+  grid-template-columns:1.12fr .88fr;
+  gap:12%;
+  padding-top:92px;
+}
+.intro-heading h2 {
+  color:#262823;
+  font-family:"Paytone One",sans-serif;
+  font-size:clamp(57px,6.6vw,92px);
+  line-height:.92;
+  letter-spacing:-.075em;
+}
+.intro-heading h2 em {
+  color:#6f9fb4;
+  font-family:"Cormorant Garamond",serif;
+  font-style:italic;
+  font-weight:500;
+  letter-spacing:-.055em;
+}
+.scribble-arrow {display:none}
+.postcard {
+  padding:0;
+  border:0;
+  box-shadow:none;
+  background:transparent;
+}
+.postcard-small {
+  width:86%;
+  transform:none;
+  margin-left:3%;
+}
+.postcard img {
+  height:260px;
+}
+.postcard-caption {
+  border-bottom:1px solid #26282350;
+  padding:12px 0;
+  color:#55594f;
+}
+.postcard-caption b {color:#6f9fb4}
+.intro-note {
+  border-left:1px solid #6f9fb4;
+  padding-left:20px;
+}
+.intro-note p {
+  font:21px/1.38 "Cormorant Garamond",serif;
+  color:#3e463f;
+}
+.note-number {color:#687267}
+.postmark {display:none}
+.big-photo-section {
+  height:690px;
+  border:0;
+  margin:0;
+}
+.big-photo-section>img {
+  object-position:center 52%;
+}
+.big-photo-sticker {display:none}
+.big-photo-caption {
+  background:#242923;
+  color:#faf5dc;
+  padding:13px 8.5%;
+  font-size:7px;
+}
+.rooms {
+  background:#faf5dc;
+}
+.rooms-heading {
+  align-items:end;
+  padding-top:85px;
+  padding-bottom:65px;
+}
+.rooms-heading h2 {
+  font-family:"Paytone One",sans-serif;
+  font-size:clamp(62px,7vw,100px);
+  line-height:.9;
+  color:#262823;
+}
+.rooms-heading h2 em {
+  color:#d18e91;
+  font-family:"Cormorant Garamond",serif;
+  font-weight:500;
+  font-style:italic;
+}
+.rooms-heading p {
+  font:20px/1.35 "Cormorant Garamond",serif;
+  color:#60665c;
+}
+.room-cards {
+  grid-template-columns:1fr .86fr;
+  gap:10%;
+}
+.room-card-offset {margin-top:110px}
+.room-image-wrap,.room-card-offset .room-image-wrap {
+  padding:0;
+  border:0;
+  box-shadow:none;
+  background:#e7eadb;
+}
+.room-sticker,.bathroom-seal {display:none}
+.room-info {border-bottom:1px solid #26282340}
+.room-info h3 {
+  font:500 34px "Cormorant Garamond",serif;
+}
+.room-info p {color:#687066}
+.room-price a {
+  border-radius:0;
+  background:transparent;
+  color:#262823;
+  border:1px solid #262823;
+}
+.room-price a:hover {
+  background:#dbe7db;
+  transform:translateY(-2px);
+}
+.bathroom-strip {
+  margin-top:125px;
+  grid-template-columns:1.05fr .95fr;
+}
+.bathroom-strip img {
+  border:0;
+  outline:0;
+  box-shadow:none;
+}
+.bathroom-strip h3 {
+  font:500 61px/.92 "Cormorant Garamond",serif;
+}
+.bathroom-strip h3 em {color:#6f9fb4}
+.experience-section {
+  background:#dbe7db;
+  color:#262823;
+  border:0;
+  padding-top:110px;
+}
+.experience-header h2 {
+  color:#262823;
+  font:clamp(65px,7.3vw,100px)/.9 "Paytone One",sans-serif;
+  letter-spacing:-.075em;
+}
+.experience-header h2 em {
+  color:#d18e91;
+  font:italic 500 1em/.9 "Cormorant Garamond",serif;
+}
+.experience-header p {
+  color:#59665d;
+  font:20px/1.35 "Cormorant Garamond",serif;
+}
+.experience-grid {gap:24px}
+.experience-card {
+  border:0;
+  outline:0;
+  box-shadow:none;
+  height:470px;
+}
+.experience-two,.experience-three {margin-top:35px}
+.experience-card:after {
+  background:linear-gradient(0deg,#172b25a8,transparent 58%);
+}
+.experience-card-text h3 {
+  font:500 39px/.96 "Cormorant Garamond",serif;
+}
+.experience-card-text span {color:#f7d66c}
+.experience-foot {color:#59665d}
+.beach-club-feature {
+  border:0;
+  outline:0;
+  box-shadow:none;
+  margin-top:65px;
+  min-height:440px;
+}
+.beach-club-copy h3 {
+  font:500 clamp(54px,6vw,82px)/.9 "Cormorant Garamond",serif;
+}
+.beach-club-copy h3 em {color:#f7d66c}
+.beach-club-sticker {display:none}
+.dining-section {background:#faf5dc}
+.dining-copy h2 {
+  font:clamp(65px,7vw,100px)/.9 "Paytone One",sans-serif;
+}
+.dining-copy h2 em {
+  font:italic 500 1em/.9 "Cormorant Garamond",serif;
+  color:#6f9fb4;
+}
+.dining-copy>p:not(.eyebrow) {
+  font:21px/1.4 "Cormorant Garamond",serif;
+}
+.dining-photo {
+  border:0;
+  box-shadow:none;
+  transform:none;
+}
+.dining-photo img {height:460px}
+.dining-doodle {display:none}
+.button-blue {
+  color:#262823;
+  background:#dbe7db;
+}
+.roadtrip-section {
+  background:#e7eadb;
+  padding-top:100px;
+  padding-bottom:120px;
+}
+.roadtrip-content {
+  grid-template-columns:.75fr .9fr 1.1fr;
+  gap:5%;
+}
+.roadtrip-copy h2 {
+  font:clamp(58px,6.6vw,90px)/.9 "Paytone One",sans-serif;
+  color:#262823;
+}
+.roadtrip-copy h2 em {
+  color:#d18e91;
+  font:italic 500 1em/.9 "Cormorant Garamond",serif;
+}
+.roadtrip-copy>p:not(.eyebrow) {
+  font:20px/1.35 "Cormorant Garamond",serif;
+}
+.roadtrip-destination {
+  padding:0;
+  border:0;
+  box-shadow:none;
+  background:transparent;
+  transform:none;
+}
+.roadtrip-destination img {height:350px}
+.destination-caption {
+  border-bottom:1px solid #26282345;
+  padding:11px 0;
+}
+.map-card {
+  padding:12px;
+  border:1px solid #26282355;
+  box-shadow:none;
+  background:#faf5dc;
+  transform:none;
+}
+.map-art {
+  background:repeating-linear-gradient(0deg,transparent 0 42px,#193e3709 43px),repeating-linear-gradient(90deg,transparent 0 42px,#193e3709 43px);
+}
+.route-ticket {display:none}
+.concierge-section {
+  background:#faf5dc;
+  background-image:var(--grain),linear-gradient(#faf5dc,#faf5dc);
+  padding-top:95px;
+  padding-bottom:85px;
+}
+.concierge-top {border-top:1px solid #26282355}
+.concierge-layout {gap:12%;padding-top:85px}
+.concierge-art {
+  background:#e7eadb;
+  border:0;
+  box-shadow:none;
+  min-height:530px;
+}
+.concierge-art:after {background:linear-gradient(180deg,transparent 45%,#152a2533)}
+.concierge-art-kicker {
+  background:#faf5dc;
+  border:0;
+  font-size:7px;
+}
+.concierge-art-ticket,.concierge-art-stamp {display:none}
+.concierge-copy h2 {
+  font:500 clamp(68px,7.5vw,105px)/.85 "Cormorant Garamond",serif;
+}
+.concierge-copy h2 em {color:#d18e91}
+.concierge-lead {
+  font:23px/1.32 "Cormorant Garamond",serif;
+}
+.concierge-small {color:#687066}
+.concierge-bottom {
+  background:#242923;
+  border:0;
+  box-shadow:none;
+  min-height:175px;
+}
+.concierge-label b {color:#dbe7db;font:14px "DM Mono"}
+.concierge-bottom img {
+  border:0;
+  box-shadow:none;
+}
+.key-tag {display:none}
+.booking-section {
+  background:#242923;
+  border:0;
+}
+.booking-heading h2 {
+  font:clamp(67px,7.5vw,105px)/.86 "Cormorant Garamond",serif;
+}
+.booking-heading h2 em {color:#d18e91}
+.booking-sticker {display:none}
+.booking-form {
+  border:0;
+  box-shadow:none;
+  background:#faf5dc;
+}
+.submit-button {
+  background:#dbe7db;
+  border:1px solid #262823;
+  border-radius:0;
+}
+.submit-button:hover {background:#d18e91}
+.last-postcard {
+  background:#faf5dc;
+  height:600px;
+}
+.last-postcard>img {
+  border:0;
+  outline:0;
+  box-shadow:none;
+}
+.last-postcard-overlay h2 {
+  font:clamp(65px,7vw,96px)/.86 "Paytone One",sans-serif;
+}
+.last-postcard-overlay h2 em {
+  font:italic 500 1em/.9 "Cormorant Garamond",serif;
+}
+.postcard-address {display:none}
+.footer {
+  background:#242923;
+  color:#faf5dc;
+  border:0;
+}
+.footer-logo {
+  font:500 44px/.82 "Cormorant Garamond",serif;
+  letter-spacing:-.04em;
+}
+.footer-logo em {font-style:italic}
+.footer-back {border-bottom-color:#faf5dc}
+.footer-bottom {border-top-color:#faf5dc45;color:#dbe7db}
+@media(max-width:900px) {
+  .hero {grid-template-columns:1fr;gap:25px;padding-top:50px}
+  .hero-copy {padding:20px 0}
+  .hero-photo-wrap {width:100%;margin:0}
+  .photo-frame {height:470px}
+  .hero h1 {font-size:clamp(90px,14vw,132px)}
+  .roadtrip-content {grid-template-columns:1fr 1fr}
+  .roadtrip-copy {grid-column:1/-1}
+  .roadtrip-destination img {height:300px}
+}
+@media(max-width:700px) {
+  .hero {padding-top:35px;padding-bottom:85px}
+  .hero h1 {font-size:clamp(77px,18vw,112px)}
+  .hero-photo-wrap:after {font-size:45px;right:-10px;bottom:-16px}
+  .photo-frame {height:350px}
+  .intro-layout {grid-template-columns:1fr;gap:35px;padding-top:55px}
+  .intro-heading h2 {font-size:clamp(58px,13vw,78px)}
+  .postcard-small {width:88%;margin-left:0}
+  .postcard img {height:230px}
+  .big-photo-section {height:470px}
+  .rooms-heading {display:block;padding:55px 0 40px}
+  .rooms-heading h2 {font-size:clamp(60px,13vw,84px)}
+  .rooms-heading p {font-size:18px}
+  .room-cards {grid-template-columns:1fr;gap:45px}
+  .room-card-offset {margin-top:0}
+  .room-image-wrap,.room-card-offset .room-image-wrap {height:400px}
+  .room-info h3 {font-size:31px}
+  .bathroom-strip {grid-template-columns:1fr;margin-top:65px;gap:30px}
+  .bathroom-strip img {height:340px}
+  .bathroom-strip h3 {font-size:49px}
+  .experience-section {padding:75px 6% 35px}
+  .experience-header {display:block}
+  .experience-header h2 {font-size:clamp(58px,13vw,82px)}
+  .experience-header p {font-size:18px}
+  .experience-grid {grid-template-columns:1fr;gap:22px}
+  .experience-card,.experience-two,.experience-three {height:410px;margin:0}
+  .beach-club-feature {min-height:360px;margin-top:42px}
+  .dining-layout {grid-template-columns:1fr;gap:35px;padding-top:55px}
+  .dining-photo {width:92%;margin:0 auto}
+  .dining-photo img {height:310px}
+  .dining-copy h2 {font-size:clamp(60px,13vw,82px)}
+  .roadtrip-content {grid-template-columns:1fr;gap:30px;padding-top:50px}
+  .roadtrip-copy {grid-column:auto}
+  .roadtrip-copy h2 {font-size:clamp(58px,13vw,82px)}
+  .roadtrip-destination {width:92%;margin:0 auto}
+  .roadtrip-destination img {height:300px}
+  .map-card {width:100%}
+  .concierge-layout {grid-template-columns:1fr;gap:35px;padding-top:50px}
+  .concierge-art {min-height:420px}
+  .concierge-art>img {height:100%;width:100%;object-fit:cover}
+  .concierge-copy h2 {font-size:clamp(68px,15vw,90px)}
+  .concierge-bottom {grid-template-columns:1fr;padding:15px}
+  .concierge-bottom img {grid-column:1;grid-row:2;height:150px}
+  .concierge-label {grid-column:1;grid-row:1}
+  .booking-section {grid-template-columns:1fr;padding:70px 6%}
+  .booking-heading {padding-top:40px}
+  .booking-heading h2 {font-size:clamp(65px,14vw,88px)}
+  .last-postcard {height:430px}
+  .last-postcard-overlay {left:10%;top:32%}
+  .last-postcard-overlay h2 {font-size:58px}
+  .footer-logo {font-size:38px}
+}
